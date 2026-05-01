@@ -114,8 +114,6 @@ Credit-Card-Fraud-Detection/
 python main.py  
 streamlit run app.py  
 
-Open:
-http://localhost:8501  
 
 ---
 ## 📸 Output Screenshots
